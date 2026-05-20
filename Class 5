@@ -47,3 +47,16 @@ It will show information about a spesific device. Helps for double nat.
 ZTE ZXHN F 689 > TP LINK DECO E4R ))) Sonos  \
                                               > Working 
 All in one > Mesh node ))) sonos device      /
+
+## Dialog
+
+- Dmesg: It shows information about hardware (Puertos, y como se mueve la information) 
+
+- AnaCapa: Software related > Data mananaged but must likely about how the data is handled in clouds > Apps and controlers
+
+## Voice assistent
+
+- Input device: Automatically hear and receive the command
+- Playback speaker: Plays content requested   
+
+  

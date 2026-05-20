@@ -65,3 +65,37 @@ If not resolved
 Recommended next steps and Guru cards:
 Actions or tests the customer will do:
 
+
+Issue description: Cannot connect a device to the system but it is still showing as missing 
+
+Name:  Adrian
+Phone: 506 86300362
+System: Existing
+App / Controller:  App Android device Samsung
+Sonos product and room name: Sonos Port  
+Troubleshooting (Include relevant topo, Guru, and diag w/explanation in steps) :
+
+* Topo:   ))) Port
+* Guru:  
+* Diag:  350 779 309
+
+TS steps: 
+- Agent asked for the tipe of light
+-The device does have a solid light white indicating that it is working correctly. 
+- Customer was guided to use the app and then run a diagnostic
+- Custome confirmed that change the network in yesterday
+- Customer confirmed that have 2 ports 
+- confirmed that this one is blinking white 
+- MAC address requested 
+- Confirmed that 
+- Customer was instructed to do a factory reset following guru (....)
+- Customer confirmed that the device is connected
+
+
+If resolved 
+Summarize the resolution:
+
+Final Diag: Issue Resolved 
+If not resolved:
+Recommended next steps and Guru cards: 
+Actions or tests the customer will do:
