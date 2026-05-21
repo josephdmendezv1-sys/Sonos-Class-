@@ -1,9 +1,6 @@
 
-
+=================================================================================
 Issue description:
-
- Name:
-Phone:
 System:Existing/New
 App / Controller:
 Sonos product and room name:
@@ -19,6 +16,8 @@ Final Diag: Issue Resolved
 If not resolved
 Recommended next steps and Guru cards:
 Actions or tests the customer will do:
+
+====================================================================================
 
 Last diag (for technical cases):
 
@@ -66,10 +65,10 @@ Recommended next steps and Guru cards:
 Actions or tests the customer will do:
 
 
-Issue description: Cannot connect a device to the system but it is still showing as missing 
+Issue description: Player missing from the app
  
 
-==================================================
+
 Name:  Adrian
 Phone: 506 86300362
 System: Existing
@@ -101,4 +100,75 @@ Final Diag: Issue Resolved
 If not resolved:
 Recommended next steps and Guru cards: 
 Actions or tests the customer will do:
-===============================================================
+
+
+
+=======================================================================================
+
+Issue Description:
+System: 
+App / Controller:  
+Sonos product and room name: 
+Troubleshooting (Include relevant topo, Guru, and diag w/explanation in steps):
+
+If resolved
+Summarize the resolution:  
+Final Diag: 
+
+If not resolved
+Recommended next steps and Guru cards:
+Actions or tests the customer will do:
+
+=======================================================================================
+
+
+Issue Description: Controller cannot find system 
+
+System: Existing
+App / Controller: Sonos App iOS 
+Sonos product and room name: All products from Sonos / Sound Bar Living Room
+Troubleshooting (Include relevant topo, Guru, and diag w/explanation in steps):
+
+
+* Q: What can the CX see in the app? 
+  A: Music Services are there > No products found message in settings. 
+
+* TS: Help
+  - Guru: User not logged in or logged in with guest account
+  - Result: N/A 
+
+* Manual Diag 
+  Diag link: 671747705  
+  Found: IP address in devices does not match the CR
+
+* Manual Diag - iOS 
+  Diag link:  687181087
+  Found: System not found
+
+* Q: What is the network in phone and iPad
+  A: CX confirmed they are
+
+* Q: Asked for the status light
+  A: No light
+
+* Q: Name of the device
+  A: Soundbar
+
+* Manuel Diag
+  Diag ID: 429372710
+  Found: Double Nat AP and Router 
+
+  Q: Soundbar SN
+  A: 8100-200wc-48-a6-5b
+
+* Topo: Apple router ))) 
+
+If resolved
+Summarize the resolution:  
+Final Diag: 
+
+If not resolved
+Recommended next steps and Guru cards:
+Actions or tests the customer will do:
+
+======================================================================================
