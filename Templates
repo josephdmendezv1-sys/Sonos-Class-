@@ -145,8 +145,8 @@ Troubleshooting (Include relevant topo, Guru, and diag w/explanation in steps):
   Diag link:  687181087
   Found: System not found
 
-* Q: What is the network in phone and iPad
-  A: CX confirmed they are
+* Q: What is the network in phone and iPad?
+  A: CX confirmed they are both shows sonos floor.
 
 * Q: Asked for the status light
   A: No light
@@ -161,7 +161,7 @@ Troubleshooting (Include relevant topo, Guru, and diag w/explanation in steps):
   Q: Soundbar SN
   A: 8100-200wc-48-a6-5b
 
-* Topo: Apple router ))) 
+* Topo: Apple router > Acccess point ))) 
 
 If resolved
 Summarize the resolution:  
