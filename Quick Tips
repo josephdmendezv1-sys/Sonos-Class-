@@ -21,18 +21,10 @@ We cannot change emails for customers
 Refer to: https://support.sonos.com/en-us/article/sonos-led-lights
 
 ### All gurus can be added to Fav
-* they will be then in a list
+* they will be then in a list (How?)
 
-## Data source
-
-   - De donde viene la musica
-
-## Data path
-   
-   - Como se comunica
-
-## Data Player 
-
-   - El sonos device
+## Grouping: 
+* Each sonos device needs at least 7 Mbps 
+* The distance from the device and the router of the Group Cordinator matter when we are having drop outs. 
 
    

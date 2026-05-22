@@ -1,0 +1,27 @@
+
+
+## Class 6 
+
+# *Troubleshooting Principles* 
+
+* ### Variables
+
+- Data source: The source where the music/Data is comming from EX: App, Music app services. 
+- Data Path: The way of the data transmits EX: Cables, Wireless, Network. 
+- Data Player: Sonos devices EX: Era 100, play 1, Arc. 
+
+* ### Internal questions to easier find the problem: 
+
+- Where is the data coming from?
+- Where is it supposed to get to?
+- How is it getting there? 
+
+* Data Source : Music Service (CDN), Controller, Line-in Source, Phone (Airplay or Casting), Music Library, Internet 
+
+* Data Path: Player to player communication (Sonosnet), Router/Gateway, Ethernet Cable, Topology, Line-In Source to player,  Player to Player communication Direct Routing/Grouping
+
+* Direct routing: La ruta del data para llegar al device. More player more complicated the data path. 
+
+Q: What is the music service you are using? 
+A: Have you tried a different music service?
+
