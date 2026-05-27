@@ -1,0 +1,84 @@
+
+
+# Audio dropouts
+
+Source: Music service, tv, Line in
+
+Data path: ARC line in, Calbe optico o HDMI, Station mode or SonosNet. 
+
+Probing Questions: 
+
+* Is it happening in only one unit? 
+Get name and model 
+
+* LED status when the drop is happening? 
+EX: Flashing white and orange
+
+* What source is the cx using? 
+Music service, line in, tv bluetooth, airplay
+
+* Is the user using multiple sources? 
+Test sonos radio and note results
+
+* When did the issue start? 
+Important
+
+* Any network modification? 
+Changes in the topology 
+
+* SonosNet or Station Mode? 
+If sonos net port, connect, C:Amp etc, is it in a rack?
+
+*AFTER ALL THIS WE CAN MAKE A DIAGNOSTIC*
+
+* Check the specific locks for interferences
+* Get topology
+* Start troubleshooting 
+
+## Why is it important to run a diagnostic? 
+
+Why? It helps to find out the cause of the audio dropouts
+
+When? While it is playing 
+
+Anacapa > Software, red letters, errors. 
+
+Wi fi TX Stats: PER, should be below 25-30%, we need to investigate the cause
+
+AP TX stats no more than 25% (This is for station mode) 
+Why is it important? Ap tx measures information the player is receiving from the AP
+
+AP RX Stats: Beacon, multicast 
+
+Per- TxQ : Red numbers 
+
+Direct Routing Matrix: 
+Used to quickly identifying which players can connect directly
+When working with grouped audio, RSSI between the group Coordinatar 
+*Look for "Low"* 
+
+
+Phyerr: Look for the last 2 colums and make sure there are no numbers 
+
+Noise floor: No more than 5 jumps 
+
+## What to ask yourself? 
+
+* If not grouped, what is the data path between the router and that player? 
+
+* Is it in Sonosnet or Station mode? 
+
+* If groupedd, how many players are grouped rogether? 
+
+* Are you seeing bad numbers in the diagnostic? 
+
+* What is the envoirment like around thgose playeres affected? 
+
+* What else is there? 
+
+
+# Settings
+
+If already eliminated the local network, player and path there are 2 settings that we can check. 
+
+Speed test and QoS

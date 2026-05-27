@@ -175,3 +175,72 @@ Recommended next steps and Guru cards:
 Actions or tests the customer will do:
 
 ======================================================================================
+Fabian Rojas
+7009 7804  
+Fabianrojas596@gmail.com
+
+System: Existing
+App / Controller :  Sonos App / MacOS 
+Sonos product and room name : N/A
+
+Troubleshooting:
+- Ask for the amount of devices > Customer has 4 devices
+- Asked for the error message > “Your computer’s firewall setting has changed.   Your Sonos controller can no longer connect to your Sonos system.”
+- Ask for the make and model of the computer > Customer confirmed that have MacOS 
+- Ask for maual Diag SNF
+https://nirvana.sonos.com/nextjs/diagnostics/d4cbfff7-3b55-4d20-b912-c01083e7c3ab
+Found the controller used is not the computer
+- Asked for another manual diag from the Correct controller
+ https://nirvana.sonos.com/nextjs/diagnostics/b6ae06dc-d915-40d6-a9a9-69f84456f262
+ Found the MacOS version > MacOS 15.7.4
+- As we found the MacOS version in the Diag we guided customer to change the firewall settings
+https://app.getguru.com/card/cdzxekEi/Configuring-macOS-13-firewall
+Customer mentioned that the Firewall was togled off
+- Offer a remote session with GTA to double check the status of the Firewall 
+https://app.getguru.com/card/i5a494ET/Starting-a-GoToAssist-remote-desktop-session
+Found that firewall settings were fine 
+- Check the location access 
+https://app.getguru.com/card/i5dqjqET/MacOS-26x-Tahoe-cant-connect-to-Sonos-with-Firewall-settings-changed-message
+Turned it on and now the app is working. 
+-Updated the Sonos App for MacOS
+https://app.getguru.com/card/ibbedngT/Checking-for-Updates
+Sonos App updated 
+Call end
+
+Summarize the resolution: Conos app could connect - Firewall correctly set up - Sonos App updated.
+
+=====================================================================================
+
+Fernanda
+Urena
+mafecascante8@gmail.com
+86252963
+
+System: Existing
+App / Controller : MacOS / Sonos App
+Sonos product and room name : N/A
+
+Troubleshooting:
+
+- Cx Asked if can download the app in desktop > Customer can in her MacOS 
+- Customer asked for the app that can download 
+https://app.getguru.com/card/iedy47dT/Sonos-app-version-compatibility
+Was advised to check the devices that she has, as she has an Arc it is compatible with the Sonos App
+- Customer downloaded the app using the sonos website
+https://support.sonos.com/en/downloads
+App Downloaded and customer could see her devices
+- Cx asked for making a ML > Agent offer GotoAssist to help with the process
+https://app.getguru.com/card/i5a494ET/Starting-a-GoToAssist-remote-desktop-session
+Customer and agent confirmed the folder that want to share (Music folder in the desktop)
+- https://app.getguru.com/card/TgdyL8kc/Adding-a-music-library-share
+Able to add Library 
+-  Customer asked how to update or add more music
+https://app.getguru.com/card/iodyMEbT/Update-a-Sonos-music-library
+Customer learned how to update the music service 
+Call ended
+
+
+
+Summarize the resolution: Customer downloaded the correct app - Added  Music Library - Customer learned how to update the Library. 
+
+====================================================================================
